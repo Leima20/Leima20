@@ -28,8 +28,8 @@ Data quality audit framework demonstrating how undetected data issues can distor
 | [Sprint3](https://github.com/Leima20/Sprint3_Leidy_Pimentel) | BigQuery bronze/silver/gold pipeline with SQL cleaning, joins, and reporting views |
 | [Sprint2](https://github.com/Leima20/Sprint2_Leidy_Pimentel) | MySQL database design and querying (joins, subqueries, views) |
 | [curso-git](https://github.com/Leima20/curso-git) | Git and version control practice |
-| [alumnes-api](https://github.com/Leima20/alumnes-api) | API development exercise (forked course template) |
-| [factures-api](https://github.com/Leima20/factures-api) | API development exercise (forked course template) |
+| [alumnes-api](https://github.com/Leima20/alumnes-api) | Git branching and pull request practice using a forked REST API template |
+| [factures-api](https://github.com/Leima20/factures-api) | Git branching and pull request practice using a forked REST API template |
 
 ---
 
